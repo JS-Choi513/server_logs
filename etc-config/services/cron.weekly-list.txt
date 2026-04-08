@@ -1,0 +1,7 @@
+total 32
+drwxr-xr-x   2 root root  4096  7월  1  2025 .
+drwxr-xr-x 150 root root 12288  4월  3 15:57 ..
+-rwxr-xr-x   1 root root   312 10월 10  2021 0anacron
+-rwxr-xr-x   1 root root  1352  1월  6  2021 man2html
+-rwxr-xr-x   1 root root  1020  3월 18  2022 man-db
+-rw-r--r--   1 root root   102  3월 23  2022 .placeholder

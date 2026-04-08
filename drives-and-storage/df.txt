@@ -1,0 +1,19 @@
+Filesystem     Type      Size  Used Avail Use% Mounted on
+tmpfs          tmpfs     101G   35M  101G   1% /run
+/dev/nvme0n1p2 ext4      1.8T   92G  1.7T   6% /
+tmpfs          tmpfs     504G     0  504G   0% /dev/shm
+tmpfs          tmpfs     5.0M     0  5.0M   0% /run/lock
+efivarfs       efivarfs  128K   33K   91K  27% /sys/firmware/efi/efivars
+/dev/nvme0n1p1 vfat      511M  6.1M  505M   2% /boot/efi
+/dev/sda       ext4       87T   11T   73T  13% /mnt/md0
+tmpfs          tmpfs     101G   80K  101G   1% /run/user/128
+overlay        overlay   1.8T   92G  1.7T   6% /var/lib/docker/overlay2/03f4df3b6e732ceea09cf03ca9fe47603f3a6ed4d42826383c8bc12fdab98029/merged
+overlay        overlay   1.8T   92G  1.7T   6% /var/lib/docker/overlay2/06c346c59552b3154e742d15edd7f067fe309b04d859b16dbbb7106c20a7a0ed/merged
+overlay        overlay   1.8T   92G  1.7T   6% /var/lib/docker/overlay2/a0953829c538e7dac8a4baec52193763b47991dc183860772b66436aa4d60871/merged
+overlay        overlay   1.8T   92G  1.7T   6% /var/lib/docker/overlay2/64d3fe3749bb71ded785d3eff1da3bf07c0ae29d009959024d4ad6eb4b38e8f1/merged
+overlay        overlay   1.8T   92G  1.7T   6% /var/lib/docker/overlay2/e2cd4a0d4f2294ef107631d417707c4d0e3c8d49c85d60a96f0ed15f64953363/merged
+overlay        overlay   1.8T   92G  1.7T   6% /var/lib/docker/overlay2/cee2eb3ee1a7493ece87f419bb152837424eadec17d96741f1a5f19acef8a16b/merged
+overlay        overlay   1.8T   92G  1.7T   6% /var/lib/docker/overlay2/401d393070a778e6fb45d80528e59acf66b1327351451829b80a4d77c6896e86/merged
+overlay        overlay   1.8T   92G  1.7T   6% /var/lib/docker/overlay2/8cb6bd06ca356159fd1d409f1770a5a1876eb176e7c144c38cc1cb246ac307d4/merged
+overlay        overlay   1.8T   92G  1.7T   6% /var/lib/docker/overlay2/173c7159b11126c8964b3b171b5e16cf3ef755ec66053a49d8610ea8ec409d21/merged
+tmpfs          tmpfs     101G   64K  101G   1% /run/user/1005

@@ -1,0 +1,7 @@
+total 32
+drwxr-xr-x   2 root root  4096  7월  2  2025 .
+drwxr-xr-x 150 root root 12288  4월  3 15:57 ..
+-rw-r--r--   1 root root   219 10월 10  2021 anacron
+-rw-r--r--   1 root root   201  1월  9  2022 e2scrub_all
+-rw-r--r--   1 root root   102  3월 23  2022 .placeholder
+-rw-r--r--   1 root root   396  2월  3  2021 sysstat

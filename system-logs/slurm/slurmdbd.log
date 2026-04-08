@@ -1,0 +1,203 @@
+[2025-07-02T10:39:14.744] Not running as root. Can't drop supplementary groups
+[2025-07-02T10:39:14.750] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-02T10:39:15.405] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-02T10:39:15.408] slurmdbd version 23.11.4 started
+[2025-07-02T14:40:58.977] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-02T14:40:59.007] Not running as root. Can't drop supplementary groups
+[2025-07-02T14:40:59.011] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-02T14:40:59.130] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-02T14:40:59.137] slurmdbd version 23.11.4 started
+[2025-07-02T14:45:02.879] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-02T14:45:02.907] Not running as root. Can't drop supplementary groups
+[2025-07-02T14:45:02.912] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-02T14:45:03.062] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-02T14:45:03.069] slurmdbd version 23.11.4 started
+[2025-07-02T15:32:47.007] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-02T15:32:47.017] Not running as root. Can't drop supplementary groups
+[2025-07-02T15:32:47.021] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-02T15:32:47.116] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-02T15:32:47.124] slurmdbd version 23.11.4 started
+[2025-07-02T15:35:38.510] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-02T15:35:38.534] Not running as root. Can't drop supplementary groups
+[2025-07-02T15:35:38.539] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-02T15:35:38.645] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-02T15:35:38.654] slurmdbd version 23.11.4 started
+[2025-07-02T15:49:42.507] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-02T15:49:42.532] Not running as root. Can't drop supplementary groups
+[2025-07-02T15:49:42.536] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-02T15:49:42.644] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-02T15:49:42.659] slurmdbd version 23.11.4 started
+[2025-07-02T15:59:16.200] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-02T15:59:16.228] Not running as root. Can't drop supplementary groups
+[2025-07-02T15:59:16.233] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-02T15:59:16.326] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-02T15:59:16.342] slurmdbd version 23.11.4 started
+[2025-07-02T16:10:23.891] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-02T16:10:23.913] Not running as root. Can't drop supplementary groups
+[2025-07-02T16:10:23.917] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-02T16:10:24.013] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-02T16:10:24.030] slurmdbd version 23.11.4 started
+[2025-07-02T16:10:51.973] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-02T16:10:52.000] Not running as root. Can't drop supplementary groups
+[2025-07-02T16:10:52.004] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-02T16:10:52.097] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-02T16:10:52.111] slurmdbd version 23.11.4 started
+[2025-07-02T16:43:41.411] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-02T17:11:50.701] Not running as root. Can't drop supplementary groups
+[2025-07-02T17:11:50.707] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-02T17:11:50.801] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-02T17:11:50.809] slurmdbd version 23.11.4 started
+[2025-07-02T17:32:47.150] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-02T17:50:53.807] Not running as root. Can't drop supplementary groups
+[2025-07-02T17:50:53.815] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-02T17:50:53.929] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-02T17:50:53.945] slurmdbd version 23.11.4 started
+[2025-07-03T16:08:08.415] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-03T16:11:24.802] Not running as root. Can't drop supplementary groups
+[2025-07-03T16:11:24.808] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-03T16:11:24.902] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-03T16:11:24.917] slurmdbd version 23.11.4 started
+[2025-07-03T18:56:00.652] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-03T19:03:27.871] Not running as root. Can't drop supplementary groups
+[2025-07-03T19:03:27.879] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-03T19:03:27.973] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-03T19:03:27.988] slurmdbd version 23.11.4 started
+[2025-07-10T09:54:45.210] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-10T10:06:55.841] Not running as root. Can't drop supplementary groups
+[2025-07-10T10:06:55.849] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-10T10:06:55.954] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-10T10:06:55.970] slurmdbd version 23.11.4 started
+[2025-07-10T10:21:36.213] pidfile not locked, assuming no running daemon
+[2025-07-10T10:21:36.213] Not running as root. Can't drop supplementary groups
+[2025-07-10T10:21:36.219] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-10T10:21:36.330] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-10T10:21:36.346] slurmdbd version 23.11.4 started
+[2025-07-10T10:44:53.362] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-10T10:49:54.220] Not running as root. Can't drop supplementary groups
+[2025-07-10T10:49:54.227] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-10T10:49:54.321] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-10T10:49:54.331] slurmdbd version 23.11.4 started
+[2025-07-10T17:16:38.347] error: Only admins/operators/coordinators can add accounts
+[2025-07-10T17:16:38.347] error: CONN:10 Security violation, DBD_ADD_USERS_COND
+[2025-07-10T17:16:38.347] error: Processing last message from connection 10(127.0.0.1) uid(1000)
+[2025-07-10T17:16:58.510] error: CONN:10 Request didn't affect anything
+
+[2025-07-10T17:16:58.510] error: Processing last message from connection 10(127.0.0.1) uid(0)
+[2025-07-10T18:06:41.153] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-10T18:10:05.638] Not running as root. Can't drop supplementary groups
+[2025-07-10T18:10:05.644] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-10T18:10:05.743] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-10T18:10:05.758] slurmdbd version 23.11.4 started
+[2025-07-10T18:16:52.973] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-10T18:20:16.810] Not running as root. Can't drop supplementary groups
+[2025-07-10T18:20:16.817] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-10T18:20:16.915] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-10T18:20:16.924] slurmdbd version 23.11.4 started
+[2025-07-10T18:32:50.110] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-10T18:36:09.854] Not running as root. Can't drop supplementary groups
+[2025-07-10T18:36:09.859] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-10T18:36:10.031] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-10T18:36:10.043] slurmdbd version 23.11.4 started
+[2025-07-11T02:02:43.767] error: CONN:8 Request didn't affect anything
+
+[2025-07-11T02:02:43.767] error: Processing last message from connection 8(127.0.0.1) uid(0)
+[2025-07-11T02:02:57.394] error: CONN:10 Request didn't affect anything
+
+[2025-07-11T02:02:57.394] error: Processing last message from connection 10(127.0.0.1) uid(0)
+[2025-07-11T02:03:01.809] error: CONN:8 Request didn't affect anything
+
+[2025-07-11T02:03:01.809] error: Processing last message from connection 8(127.0.0.1) uid(0)
+[2025-07-11T02:03:05.988] error: CONN:10 Request didn't affect anything
+
+[2025-07-11T02:03:05.988] error: Processing last message from connection 10(127.0.0.1) uid(0)
+[2025-07-11T02:03:09.635] error: CONN:8 Request didn't affect anything
+
+[2025-07-11T02:03:09.635] error: Processing last message from connection 8(127.0.0.1) uid(0)
+[2025-07-11T02:12:31.440] error: Only admins/coordinators can remove users
+[2025-07-11T02:12:31.440] error: CONN:10 Your user doesn't have privilege to perform this action
+[2025-07-11T02:12:31.440] error: CONN:10 Security violation, DBD_REMOVE_USERS
+[2025-07-11T02:12:31.440] error: Processing last message from connection 10(127.0.0.1) uid(1000)
+[2025-07-11T11:11:36.263] Terminate signal (SIGINT or SIGTERM) received
+[2025-07-11T14:02:37.587] Not running as root. Can't drop supplementary groups
+[2025-07-11T14:02:37.587] error: Couldn't find the specified plugin name for auth/munge looking at all files
+[2025-07-11T14:02:37.587] error: cannot open plugin directory /usr/lib/local/slurm
+[2025-07-11T14:02:37.587] error: cannot find auth plugin for auth/munge
+[2025-07-11T14:02:37.588] error: cannot create auth context for auth/munge
+[2025-07-11T14:02:37.588] fatal: Unable to initialize authentication plugins
+[2025-07-14T08:46:46.818] pidfile not locked, assuming no running daemon
+[2025-07-14T08:46:46.818] Not running as root. Can't drop supplementary groups
+[2025-07-14T08:46:46.818] error: Couldn't find the specified plugin name for auth/munge looking at all files
+[2025-07-14T08:46:46.818] error: cannot open plugin directory /usr/lib/local/slurm
+[2025-07-14T08:46:46.818] error: cannot find auth plugin for auth/munge
+[2025-07-14T08:46:46.818] error: cannot create auth context for auth/munge
+[2025-07-14T08:46:46.818] fatal: Unable to initialize authentication plugins
+[2025-07-25T10:18:55.116] pidfile not locked, assuming no running daemon
+[2025-07-25T10:18:55.116] Not running as root. Can't drop supplementary groups
+[2025-07-25T10:18:55.116] error: Couldn't find the specified plugin name for auth/munge looking at all files
+[2025-07-25T10:18:55.116] error: cannot open plugin directory /usr/lib/local/slurm
+[2025-07-25T10:18:55.116] error: cannot find auth plugin for auth/munge
+[2025-07-25T10:18:55.116] error: cannot create auth context for auth/munge
+[2025-07-25T10:18:55.116] fatal: Unable to initialize authentication plugins
+[2025-07-25T10:20:45.180] pidfile not locked, assuming no running daemon
+[2025-07-25T10:20:45.180] Not running as root. Can't drop supplementary groups
+[2025-07-25T10:20:45.180] error: Couldn't find the specified plugin name for auth/munge looking at all files
+[2025-07-25T10:20:45.180] error: cannot open plugin directory /usr/lib/local/slurm
+[2025-07-25T10:20:45.180] error: cannot find auth plugin for auth/munge
+[2025-07-25T10:20:45.180] error: cannot create auth context for auth/munge
+[2025-07-25T10:20:45.180] fatal: Unable to initialize authentication plugins
+[2025-07-25T10:23:05.775] pidfile not locked, assuming no running daemon
+[2025-07-25T10:23:05.776] Not running as root. Can't drop supplementary groups
+[2025-07-25T10:23:05.776] error: Couldn't find the specified plugin name for auth/munge looking at all files
+[2025-07-25T10:23:05.776] error: cannot open plugin directory /usr/lib/local/slurm
+[2025-07-25T10:23:05.776] error: cannot find auth plugin for auth/munge
+[2025-07-25T10:23:05.776] error: cannot create auth context for auth/munge
+[2025-07-25T10:23:05.776] fatal: Unable to initialize authentication plugins
+[2025-07-25T10:23:49.919] pidfile not locked, assuming no running daemon
+[2025-07-25T10:23:49.919] Not running as root. Can't drop supplementary groups
+[2025-07-25T10:23:49.919] error: Couldn't find the specified plugin name for auth/munge looking at all files
+[2025-07-25T10:23:49.919] error: cannot open plugin directory /usr/lib/local/slurm
+[2025-07-25T10:23:49.920] error: cannot find auth plugin for auth/munge
+[2025-07-25T10:23:49.920] error: cannot create auth context for auth/munge
+[2025-07-25T10:23:49.920] fatal: Unable to initialize authentication plugins
+[2025-07-25T10:33:13.570] pidfile not locked, assuming no running daemon
+[2025-07-25T10:33:13.570] Not running as root. Can't drop supplementary groups
+[2025-07-25T10:33:13.570] error: Couldn't find the specified plugin name for auth/munge looking at all files
+[2025-07-25T10:33:13.570] error: cannot open plugin directory /usr/lib/local/slurm
+[2025-07-25T10:33:13.570] error: cannot find auth plugin for auth/munge
+[2025-07-25T10:33:13.570] error: cannot create auth context for auth/munge
+[2025-07-25T10:33:13.570] fatal: Unable to initialize authentication plugins
+[2025-07-25T10:37:13.717] pidfile not locked, assuming no running daemon
+[2025-07-25T10:37:13.717] Not running as root. Can't drop supplementary groups
+[2025-07-25T10:37:13.728] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-07-25T10:37:13.825] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-07-25T10:37:13.838] slurmdbd version 23.11.4 started
+[2025-12-09T11:07:09.093] pidfile not locked, assuming no running daemon
+[2025-12-09T11:07:09.093] Not running as root. Can't drop supplementary groups
+[2025-12-09T11:07:09.101] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-12-09T11:07:09.211] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-12-09T11:07:09.227] slurmdbd version 23.11.4 started
+[2025-12-09T11:19:00.242] pidfile not locked, assuming no running daemon
+[2025-12-09T11:19:00.242] Not running as root. Can't drop supplementary groups
+[2025-12-09T11:19:00.250] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2025-12-09T11:19:00.352] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2025-12-09T11:19:00.369] slurmdbd version 23.11.4 started
+[2026-03-12T09:56:13.948] pidfile not locked, assuming no running daemon
+[2026-03-12T09:56:13.948] Not running as root. Can't drop supplementary groups
+[2026-03-12T09:56:13.954] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2026-03-12T09:56:14.050] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2026-03-12T09:56:14.059] slurmdbd version 23.11.4 started
+[2026-03-16T09:37:33.819] pidfile not locked, assuming no running daemon
+[2026-03-16T09:37:33.820] Not running as root. Can't drop supplementary groups
+[2026-03-16T09:37:33.825] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2026-03-16T09:37:33.916] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2026-03-16T09:37:33.925] slurmdbd version 23.11.4 started
+[2026-03-17T11:26:31.858] Terminate signal (SIGINT or SIGTERM) received
+[2026-03-17T11:46:59.977] Not running as root. Can't drop supplementary groups
+[2026-03-17T11:46:59.984] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2026-03-17T11:47:00.080] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2026-03-17T11:47:00.097] slurmdbd version 23.11.4 started
+[2026-04-08T08:56:34.553] pidfile not locked, assuming no running daemon
+[2026-04-08T08:56:34.553] Not running as root. Can't drop supplementary groups
+[2026-04-08T08:56:34.559] accounting_storage/as_mysql: _check_mysql_concat_is_sane: MySQL server version is: 10.6.22-MariaDB-0ubuntu0.22.04.1
+[2026-04-08T08:56:34.656] accounting_storage/as_mysql: init: Accounting storage MYSQL plugin loaded
+[2026-04-08T08:56:34.665] slurmdbd version 23.11.4 started

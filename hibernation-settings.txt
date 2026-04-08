@@ -1,0 +1,20 @@
+○ hibernate.target
+     Loaded: masked (Reason: Unit hibernate.target is masked.)
+     Active: inactive (dead)
+
+○ hybrid-sleep.target
+     Loaded: masked (Reason: Unit hybrid-sleep.target is masked.)
+     Active: inactive (dead)
+
+○ suspend-then-hibernate.target - Suspend; Hibernate if not used for a period of time
+     Loaded: loaded (/lib/systemd/system/suspend-then-hibernate.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+○ sleep.target
+     Loaded: masked (Reason: Unit sleep.target is masked.)
+     Active: inactive (dead)
+
+○ suspend.target
+     Loaded: masked (Reason: Unit suspend.target is masked.)
+     Active: inactive (dead)

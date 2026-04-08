@@ -1,0 +1,27 @@
+    Serial Number                         : 1322422016714
+        Chassis Serial Number             : N/A
+        Bus Id                            : 00000000:01:00.0
+    Serial Number                         : 1322322020919
+        Chassis Serial Number             : N/A
+        Bus Id                            : 00000000:23:00.0
+    Serial Number                         : 1322422017230
+        Chassis Serial Number             : N/A
+        Bus Id                            : 00000000:24:00.0
+    Serial Number                         : 1653522039676
+        Chassis Serial Number             : N/A
+        Bus Id                            : 00000000:41:00.0
+    Serial Number                         : 1652922024874
+        Chassis Serial Number             : N/A
+        Bus Id                            : 00000000:61:00.0
+    Serial Number                         : 1652922026846
+        Chassis Serial Number             : N/A
+        Bus Id                            : 00000000:81:00.0
+    Serial Number                         : 1322422016880
+        Chassis Serial Number             : N/A
+        Bus Id                            : 00000000:A1:00.0
+    Serial Number                         : 1322422016685
+        Chassis Serial Number             : N/A
+        Bus Id                            : 00000000:C1:00.0
+    Serial Number                         : 1652922026358
+        Chassis Serial Number             : N/A
+        Bus Id                            : 00000000:E1:00.0

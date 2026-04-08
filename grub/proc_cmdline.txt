@@ -1,0 +1,1 @@
+BOOT_IMAGE=/boot/vmlinuz-6.8.0-106-generic root=UUID=4e29fc59-19e9-4790-aaa4-59a4736974c3 ro quiet splash pcie_aspm=off iommu=pt vt.handoff=7

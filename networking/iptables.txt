@@ -1,0 +1,66 @@
+Chain INPUT (policy ACCEPT)
+num  target     prot opt source               destination         
+
+Chain FORWARD (policy DROP)
+num  target     prot opt source               destination         
+1    DOCKER-USER  all  --  anywhere             anywhere            
+2    DOCKER-FORWARD  all  --  anywhere             anywhere            
+
+Chain OUTPUT (policy ACCEPT)
+num  target     prot opt source               destination         
+
+Chain DOCKER (5 references)
+num  target     prot opt source               destination         
+1    ACCEPT     tcp  --  anywhere             172.21.0.3           tcp dpt:http-alt
+2    ACCEPT     tcp  --  anywhere             172.19.0.2           tcp dpt:http
+3    DROP       all  --  anywhere             anywhere            
+4    DROP       all  --  anywhere             anywhere            
+5    DROP       all  --  anywhere             anywhere            
+6    DROP       all  --  anywhere             anywhere            
+7    DROP       all  --  anywhere             anywhere            
+
+Chain DOCKER-BRIDGE (1 references)
+num  target     prot opt source               destination         
+1    DOCKER     all  --  anywhere             anywhere            
+2    DOCKER     all  --  anywhere             anywhere            
+3    DOCKER     all  --  anywhere             anywhere            
+4    DOCKER     all  --  anywhere             anywhere            
+5    DOCKER     all  --  anywhere             anywhere            
+
+Chain DOCKER-CT (1 references)
+num  target     prot opt source               destination         
+1    ACCEPT     all  --  anywhere             anywhere             ctstate RELATED,ESTABLISHED
+2    ACCEPT     all  --  anywhere             anywhere             ctstate RELATED,ESTABLISHED
+3    ACCEPT     all  --  anywhere             anywhere             ctstate RELATED,ESTABLISHED
+4    ACCEPT     all  --  anywhere             anywhere             ctstate RELATED,ESTABLISHED
+5    ACCEPT     all  --  anywhere             anywhere             ctstate RELATED,ESTABLISHED
+
+Chain DOCKER-FORWARD (1 references)
+num  target     prot opt source               destination         
+1    DOCKER-CT  all  --  anywhere             anywhere            
+2    DOCKER-ISOLATION-STAGE-1  all  --  anywhere             anywhere            
+3    DOCKER-BRIDGE  all  --  anywhere             anywhere            
+4    ACCEPT     all  --  anywhere             anywhere            
+5    ACCEPT     all  --  anywhere             anywhere            
+6    ACCEPT     all  --  anywhere             anywhere            
+7    ACCEPT     all  --  anywhere             anywhere            
+8    ACCEPT     all  --  anywhere             anywhere            
+
+Chain DOCKER-ISOLATION-STAGE-1 (1 references)
+num  target     prot opt source               destination         
+1    DOCKER-ISOLATION-STAGE-2  all  --  anywhere             anywhere            
+2    DOCKER-ISOLATION-STAGE-2  all  --  anywhere             anywhere            
+3    DOCKER-ISOLATION-STAGE-2  all  --  anywhere             anywhere            
+4    DOCKER-ISOLATION-STAGE-2  all  --  anywhere             anywhere            
+5    DOCKER-ISOLATION-STAGE-2  all  --  anywhere             anywhere            
+
+Chain DOCKER-ISOLATION-STAGE-2 (5 references)
+num  target     prot opt source               destination         
+1    DROP       all  --  anywhere             anywhere            
+2    DROP       all  --  anywhere             anywhere            
+3    DROP       all  --  anywhere             anywhere            
+4    DROP       all  --  anywhere             anywhere            
+5    DROP       all  --  anywhere             anywhere            
+
+Chain DOCKER-USER (1 references)
+num  target     prot opt source               destination         

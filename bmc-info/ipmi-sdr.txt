@@ -1,0 +1,77 @@
+3VSB             | 3.36 Volts        | ok
+5VSB             | 4.89 Volts        | ok
+CPU1 Vcore       | 0.76 Volts        | ok
+CPU1 SOC         | 0.86 Volts        | ok
+CPU1 VCCM ABCD   | 1.22 Volts        | ok
+CPU1 VCCM EFGH   | 1.22 Volts        | ok
+CPU2 Vcore       | 1.19 Volts        | ok
+CPU2 SOC         | 1.03 Volts        | ok
+CPU1 1.8V RUN    | 1.86 Volts        | ok
+CPU2 VCCM IJKL   | 1.22 Volts        | ok
+CPU2 VCCM MNOP   | 1.23 Volts        | ok
+BAT              | 3.12 Volts        | ok
+3V               | 3.24 Volts        | ok
+5V               | 4.92 Volts        | ok
+12V              | 12.20 Volts       | ok
+PSU1 VIN         | 220 Volts         | ok
+PSU2 VIN         | 222 Volts         | ok
+PSU1 IOUT        | no reading        | ns
+PSU2 IOUT        | no reading        | ns
+CPU1 Temp        | 26 degrees C      | ok
+CPU2 Temp        | 31 degrees C      | ok
+U6744 Temp1      | 22 degrees C      | ok
+X550AT2 Temp2    | 26 degrees C      | ok
+TQ1 Temp1        | 19 degrees C      | ok
+UTHR1 Temp2      | 24 degrees C      | ok
+BQTHR1  Temp     | 21 degrees C      | ok
+BQTHR2  Temp     | 27 degrees C      | ok
+UTHR2 Temp       | 25 degrees C      | ok
+BQTHR3 Temp      | 24 degrees C      | ok
+BQTHR4 Temp      | 22 degrees C      | ok
+DDR4_A Temp      | 28 degrees C      | ok
+DDR4_B Temp      | 27 degrees C      | ok
+DDR4_C Temp      | 27 degrees C      | ok
+DDR4_D Temp      | 27 degrees C      | ok
+DDR4_E Temp      | 28 degrees C      | ok
+DDR4_F Temp      | 28 degrees C      | ok
+DDR4_G Temp      | 28 degrees C      | ok
+DDR4_H Temp      | 27 degrees C      | ok
+DDR4_I Temp      | 27 degrees C      | ok
+DDR4_J Temp      | 27 degrees C      | ok
+DDR4_K Temp      | 27 degrees C      | ok
+DDR4_L Temp      | 28 degrees C      | ok
+DDR4_M Temp      | 28 degrees C      | ok
+DDR4_N Temp      | 28 degrees C      | ok
+DDR4_O Temp      | 27 degrees C      | ok
+DDR4_P Temp      | 28 degrees C      | ok
+PSU1 Temp        | 40 degrees C      | ok
+PSU2 Temp        | 40 degrees C      | ok
+FAN1             | no reading        | ns
+FAN2             | no reading        | ns
+FAN3             | no reading        | ns
+FAN4             | no reading        | ns
+FAN5             | no reading        | ns
+FAN6             | no reading        | ns
+FAN7             | no reading        | ns
+FAN8             | no reading        | ns
+FAN1_2           | no reading        | ns
+FAN2_2           | no reading        | ns
+FAN3_2           | no reading        | ns
+FAN4_2           | no reading        | ns
+FAN5_2           | no reading        | ns
+FAN6_2           | no reading        | ns
+FAN7_2           | no reading        | ns
+FAN8_2           | no reading        | ns
+PSU1 PIN         | 220 Watts         | ok
+PSU2 PIN         | 220 Watts         | ok
+PSU1 POUT        | 200 Watts         | ok
+PSU2 POUT        | 200 Watts         | ok
+ChassisIntr      | 0x00              | ok
+CPU1_PROCHOT     | 0x00              | ok
+CPU2_PROCHOT     | 0x00              | ok
+CPU1_THERMTRIP   | 0x00              | ok
+CPU2_THERMTRIP   | 0x00              | ok
+PSU1 Status      | 0x00              | ok
+PSU2 Status      | 0x00              | ok
+PSU1 AC lost     | 0x00              | ok
+PSU2 AC lost     | 0x00              | ok

@@ -1,0 +1,27 @@
+smartctl 7.2 2020-12-30 r5155 [x86_64-linux-6.8.0-106-generic] (local build)
+Copyright (C) 2002-20, Bruce Allen, Christian Franke, www.smartmontools.org
+
+=== START OF INFORMATION SECTION ===
+Vendor:               AVAGO
+Product:              MR9361-8i
+Revision:             4.68
+Compliance:           SPC-3
+User Capacity:        96,002,182,742,016 bytes [96.0 TB]
+Logical block size:   512 bytes
+Physical block size:  4096 bytes
+Logical Unit id:      0x600605b00d5515142ff911820b77c878
+Serial number:        0078c8770b8211f92f1415550db00506
+Device type:          disk
+Local Time is:        Wed Apr  8 09:08:18 2026 KST
+SMART support is:     Unavailable - device lacks SMART capability.
+Read Cache is:        Enabled
+Writeback Cache is:   Disabled
+
+=== START OF READ SMART DATA SECTION ===
+Current Drive Temperature:     0 C
+Drive Trip Temperature:        0 C
+
+Error Counter logging not supported
+
+Device does not support Self Test logging
+Device does not support Background scan results logging

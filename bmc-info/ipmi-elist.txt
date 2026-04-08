@@ -1,0 +1,90 @@
+   1 |  Pre-Init  |0000666943| System Event | Timestamp Clock Sync | Asserted
+   2 | 07/10/2025 | 01:04:03 | System Event | Timestamp Clock Sync | Asserted
+   3 | 07/10/2025 | 01:04:03 | Unknown #0xc7 |  | Asserted
+   4 | 07/10/2025 | 01:05:31 | Unknown #0xc7 |  | Asserted
+   5 | 07/10/2025 | 01:18:46 | Unknown #0xc7 |  | Asserted
+   6 | 07/10/2025 | 01:20:10 | Unknown #0xc7 |  | Asserted
+   7 | 07/10/2025 | 01:47:02 | Unknown #0xc7 |  | Asserted
+   8 | 07/10/2025 | 01:48:27 | Unknown #0xc7 |  | Asserted
+   9 | 07/10/2025 | 09:07:50 | Unknown #0xc7 |  | Asserted
+   a | 07/10/2025 | 09:08:39 | Unknown #0xc7 |  | Asserted
+   b | 07/10/2025 | 09:17:56 | Unknown #0xc7 |  | Asserted
+   c | 07/10/2025 | 09:18:49 | Unknown #0xc7 |  | Asserted
+   d | 07/10/2025 | 09:33:53 | Unknown #0xc7 |  | Asserted
+   e | 07/10/2025 | 09:34:43 | Unknown #0xc7 |  | Asserted
+   f | 07/11/2025 | 02:27:38 | Voltage PSU1 VIN | Lower Critical going low  | Asserted | Reading 0 < Threshold 180 Volts
+  10 | 07/11/2025 | 02:27:38 | Power Supply PSU1 AC lost | Power Supply AC lost | Asserted
+  11 | 07/11/2025 | 02:27:39 | Voltage PSU2 VIN | Lower Critical going low  | Asserted | Reading 0 < Threshold 180 Volts
+  12 | 07/11/2025 | 02:27:39 | Power Supply PSU2 AC lost | Power Supply AC lost | Asserted
+  13 |  Pre-Init  |0000000042| Power Supply PSU1 Status | Presence detected | Asserted
+  14 |  Pre-Init  |0000000042| Power Supply PSU2 Status | Presence detected | Asserted
+  15 |  Pre-Init  |0000000223| System Event | Timestamp Clock Sync | Asserted
+  16 | 07/11/2025 | 04:59:39 | Unknown #0xc7 |  | Asserted
+  17 | 07/11/2025 | 04:59:39 | System Event | Timestamp Clock Sync | Asserted
+  18 | 07/11/2025 | 05:01:09 | Unknown #0xc7 |  | Asserted
+  19 |  Pre-Init  |0000000042| Power Supply PSU1 Status | Presence detected | Asserted
+  1a |  Pre-Init  |0000000042| Power Supply PSU2 Status | Presence detected | Asserted
+  1b |  Pre-Init  |0000161911| System Event | Timestamp Clock Sync | Asserted
+  1c | 07/13/2025 | 23:43:45 | System Event | Timestamp Clock Sync | Asserted
+  1d | 07/13/2025 | 23:43:45 | Unknown #0xc7 |  | Asserted
+  1e | 07/13/2025 | 23:45:13 | Unknown #0xc7 |  | Asserted
+  1f | 07/17/2025 | 16:51:51 | Power Supply PSU1 Status | Presence detected | Deasserted
+  20 | 07/17/2025 | 16:51:56 | Power Supply PSU1 Status | Presence detected | Asserted
+  21 | 12/06/2025 | 19:37:10 | Power Supply PSU1 Status | Presence detected | Deasserted
+  22 | 12/06/2025 | 19:37:15 | Power Supply PSU1 Status | Presence detected | Asserted
+  23 | 12/09/2025 | 00:14:56 | Voltage PSU1 VIN | Lower Critical going low  | Asserted | Reading 0 < Threshold 180 Volts
+  24 | 12/09/2025 | 00:14:56 | Power Supply PSU1 AC lost | Power Supply AC lost | Asserted
+  25 | 12/09/2025 | 00:14:59 | Voltage PSU2 VIN | Lower Critical going low  | Asserted | Reading 0 < Threshold 180 Volts
+  26 | 12/09/2025 | 00:14:59 | Power Supply PSU2 AC lost | Power Supply AC lost | Asserted
+  27 |  Pre-Init  |0000000043| Power Supply PSU1 Status | Presence detected | Asserted
+  28 |  Pre-Init  |0000000043| Power Supply PSU2 Status | Presence detected | Asserted
+  29 |  Pre-Init  |0000000141| System Event | Timestamp Clock Sync | Asserted
+  2a | 12/09/2025 | 02:04:23 | System Event | Timestamp Clock Sync | Asserted
+  2b | 12/09/2025 | 02:04:23 | Unknown #0xc7 |  | Asserted
+  2c | 12/09/2025 | 02:05:25 | Unknown #0xc7 |  | Asserted
+  2d |  Pre-Init  |0000000043| Power Supply PSU1 Status | Presence detected | Asserted
+  2e |  Pre-Init  |0000000043| Power Supply PSU2 Status | Presence detected | Asserted
+  2f |  Pre-Init  |0000000140| System Event | Timestamp Clock Sync | Asserted
+  30 | 12/09/2025 | 02:15:48 | System Event | Timestamp Clock Sync | Asserted
+  31 | 12/09/2025 | 02:15:48 | Unknown #0xc7 |  | Asserted
+  32 | 12/09/2025 | 02:17:14 | Unknown #0xc7 |  | Asserted
+  33 | 12/12/2025 | 05:09:13 | Power Supply PSU1 Status | Presence detected | Deasserted
+  34 | 12/12/2025 | 05:09:19 | Power Supply PSU1 Status | Presence detected | Asserted
+  35 | 12/25/2025 | 05:44:28 | Power Supply PSU1 Status | Presence detected | Deasserted
+  36 | 12/25/2025 | 05:44:33 | Power Supply PSU1 Status | Presence detected | Asserted
+  37 | 01/31/2026 | 08:22:36 | Power Supply PSU1 Status | Presence detected | Deasserted
+  38 | 01/31/2026 | 08:22:41 | Power Supply PSU1 Status | Presence detected | Asserted
+  39 |  Pre-Init  |0000000044| Power Supply PSU1 Status | Presence detected | Asserted
+  3a |  Pre-Init  |0000000044| Power Supply PSU2 Status | Presence detected | Asserted
+  3b |  Pre-Init  |0000000141| Unknown #0xc7 |  | Asserted
+  3c |  Pre-Init  |0000000141| System Event | Timestamp Clock Sync | Asserted
+  3d | 03/12/2026 | 00:53:13 | System Event | Timestamp Clock Sync | Asserted
+  3e | 03/12/2026 | 00:54:15 | Unknown #0xc7 |  | Asserted
+  3f |  Pre-Init  |0000000043| Power Supply PSU1 Status | Presence detected | Asserted
+  40 |  Pre-Init  |0000000043| Power Supply PSU2 Status | Presence detected | Asserted
+  41 |  Pre-Init  |0000000141| System Event | Timestamp Clock Sync | Asserted
+  42 | 03/16/2026 | 00:34:44 | System Event | Timestamp Clock Sync | Asserted
+  43 | 03/16/2026 | 00:34:44 | Unknown #0xc7 |  | Asserted
+  44 | 03/16/2026 | 00:35:46 | Unknown #0xc7 |  | Asserted
+  45 |  Pre-Init  |0000000043| Power Supply PSU1 Status | Presence detected | Asserted
+  46 |  Pre-Init  |0000000043| Power Supply PSU2 Status | Presence detected | Asserted
+  47 |  Pre-Init  |0000000139| System Event | Timestamp Clock Sync | Asserted
+  48 | 03/17/2026 | 02:37:20 | Unknown #0xc7 |  | Asserted
+  49 | 03/17/2026 | 02:37:20 | System Event | Timestamp Clock Sync | Asserted
+  4a | 03/17/2026 | 02:38:45 | Unknown #0xc7 |  | Asserted
+  4b | 03/17/2026 | 02:44:26 | Unknown #0xc7 |  | Asserted
+  4c | 03/17/2026 | 02:45:31 | Unknown #0xc7 |  | Asserted
+  4d | 03/17/2026 | 02:48:46 | Critical Interrupt | PCI PERR | Asserted
+  4e | 03/17/2026 | 02:48:47 | Critical Interrupt | PCI PERR | Asserted
+  4f | 03/24/2026 | 15:33:39 | Power Supply PSU1 Status | Presence detected | Deasserted
+  50 | 03/24/2026 | 15:33:44 | Power Supply PSU1 Status | Presence detected | Asserted
+  51 | 04/06/2026 | 02:45:12 | Power Supply PSU1 Status | Presence detected | Deasserted
+  52 | 04/06/2026 | 02:45:18 | Power Supply PSU1 Status | Presence detected | Asserted
+  53 | 04/07/2026 | 01:09:13 | Power Supply PSU1 Status | Presence detected | Deasserted
+  54 | 04/07/2026 | 01:09:18 | Power Supply PSU1 Status | Presence detected | Asserted
+  55 |  Pre-Init  |0000000043| Power Supply PSU1 Status | Presence detected | Asserted
+  56 |  Pre-Init  |0000000043| Power Supply PSU2 Status | Presence detected | Asserted
+  57 |  Pre-Init  |0000000142| System Event | Timestamp Clock Sync | Asserted
+  58 | 04/07/2026 | 23:53:22 | System Event | Timestamp Clock Sync | Asserted
+  59 | 04/07/2026 | 23:53:22 | Unknown #0xc7 |  | Asserted
+  5a | 04/07/2026 | 23:55:04 | Unknown #0xc7 |  | Asserted

@@ -1,0 +1,25 @@
+NAME        MAJ:MIN RM   SIZE RO FSTYPE   LABEL UUID                                 TYPE MOUNTPOINT
+loop0         7:0    0     4K  1 squashfs                                            loop /snap/bare/5
+loop1         7:1    0    74M  1 squashfs                                            loop /snap/core22/2339
+loop2         7:2    0    74M  1 squashfs                                            loop /snap/core22/2411
+loop3         7:3    0  66.8M  1 squashfs                                            loop /snap/core24/1499
+loop4         7:4    0  66.8M  1 squashfs                                            loop /snap/core24/1587
+loop5         7:5    0 254.9M  1 squashfs                                            loop /snap/firefox/7967
+loop6         7:6    0 273.5M  1 squashfs                                            loop /snap/firefox/8054
+loop7         7:7    0 516.2M  1 squashfs                                            loop /snap/gnome-42-2204/226
+loop8         7:8    0 531.4M  1 squashfs                                            loop /snap/gnome-42-2204/247
+loop9         7:9    0 669.8M  1 squashfs                                            loop /snap/gnome-46-2404/145
+loop10        7:10   0 606.1M  1 squashfs                                            loop /snap/gnome-46-2404/153
+loop11        7:11   0  91.7M  1 squashfs                                            loop /snap/gtk-common-themes/1535
+loop12        7:12   0   395M  1 squashfs                                            loop /snap/mesa-2404/1165
+loop13        7:13   0 290.8M  1 squashfs                                            loop /snap/mesa-2404/912
+loop14        7:14   0  12.9M  1 squashfs                                            loop /snap/snap-store/1113
+loop15        7:15   0  12.2M  1 squashfs                                            loop /snap/snap-store/1216
+loop16        7:16   0  48.1M  1 squashfs                                            loop /snap/snapd/25935
+loop17        7:17   0  48.4M  1 squashfs                                            loop /snap/snapd/26382
+loop18        7:18   0   576K  1 squashfs                                            loop /snap/snapd-desktop-integration/343
+loop19        7:19   0   580K  1 squashfs                                            loop /snap/snapd-desktop-integration/357
+sda           8:0    0  87.3T  0 ext4           2431c54b-1278-4e5f-be4f-c7d5c702ad89 disk /mnt/md0
+nvme0n1     259:0    0   1.8T  0                                                     disk 
+├─nvme0n1p1 259:1    0   512M  0 vfat           27D1-E1A2                            part /boot/efi
+└─nvme0n1p2 259:2    0   1.8T  0 ext4           4e29fc59-19e9-4790-aaa4-59a4736974c3 part /

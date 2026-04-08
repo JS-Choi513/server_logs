@@ -1,0 +1,471 @@
+[2025-07-02T09:49:08.599] error: Couldn't find the specified plugin name for cgroup/v2 looking at all files
+[2025-07-02T09:49:08.600] error: cannot find cgroup plugin for cgroup/v2
+[2025-07-02T09:49:08.600] error: cannot create cgroup context for cgroup/v2
+[2025-07-02T09:49:08.600] error: Unable to initialize cgroup plugin
+[2025-07-02T09:49:08.600] error: slurmd initialization failed
+[2025-07-02T09:51:36.891] error: Couldn't find the specified plugin name for cgroup/v2 looking at all files
+[2025-07-02T09:51:36.892] error: cannot find cgroup plugin for cgroup/v2
+[2025-07-02T09:51:36.892] error: cannot create cgroup context for cgroup/v2
+[2025-07-02T09:51:36.892] error: Unable to initialize cgroup plugin
+[2025-07-02T09:51:36.892] error: slurmd initialization failed
+[2025-07-02T09:52:02.932] error: Couldn't find the specified plugin name for cgroup/v2 looking at all files
+[2025-07-02T09:52:02.933] error: cannot find cgroup plugin for cgroup/v2
+[2025-07-02T09:52:02.933] error: cannot create cgroup context for cgroup/v2
+[2025-07-02T09:52:02.933] error: Unable to initialize cgroup plugin
+[2025-07-02T09:52:02.933] error: slurmd initialization failed
+[2025-07-02T09:52:12.586] error: Couldn't find the specified plugin name for cgroup/v2 looking at all files
+[2025-07-02T09:52:12.587] error: cannot find cgroup plugin for cgroup/v2
+[2025-07-02T09:52:12.587] error: cannot create cgroup context for cgroup/v2
+[2025-07-02T09:52:12.587] error: Unable to initialize cgroup plugin
+[2025-07-02T09:52:12.587] error: slurmd initialization failed
+[2025-07-02T10:11:16.986] error: Couldn't find the specified plugin name for cgroup/v2 looking at all files
+[2025-07-02T10:11:16.989] error: cannot find cgroup plugin for cgroup/v2
+[2025-07-02T10:11:16.989] error: cannot create cgroup context for cgroup/v2
+[2025-07-02T10:11:16.989] error: Unable to initialize cgroup plugin
+[2025-07-02T10:11:16.989] error: slurmd initialization failed
+[2025-07-02T10:18:06.777] error: Couldn't find the specified plugin name for cgroup/v2 looking at all files
+[2025-07-02T10:18:06.780] error: cannot find cgroup plugin for cgroup/v2
+[2025-07-02T10:18:06.780] error: cannot create cgroup context for cgroup/v2
+[2025-07-02T10:18:06.780] error: Unable to initialize cgroup plugin
+[2025-07-02T10:18:06.780] error: slurmd initialization failed
+[2025-07-02T10:21:44.064] error: Couldn't find the specified plugin name for cgroup/v2 looking at all files
+[2025-07-02T10:21:44.064] error: cannot find cgroup plugin for cgroup/v2
+[2025-07-02T10:21:44.064] error: cannot create cgroup context for cgroup/v2
+[2025-07-02T10:21:44.064] error: Unable to initialize cgroup plugin
+[2025-07-02T10:21:44.064] error: slurmd initialization failed
+[2025-07-02T10:25:48.583] error: Couldn't find the specified plugin name for cgroup/v2 looking at all files
+[2025-07-02T10:25:48.584] error: cannot find cgroup plugin for cgroup/v2
+[2025-07-02T10:25:48.584] error: cannot create cgroup context for cgroup/v2
+[2025-07-02T10:25:48.584] error: Unable to initialize cgroup plugin
+[2025-07-02T10:25:48.584] error: slurmd initialization failed
+[2025-07-02T10:26:30.107] error: Couldn't find the specified plugin name for cgroup/v2 looking at all files
+[2025-07-02T10:26:30.108] error: cannot find cgroup plugin for cgroup/v2
+[2025-07-02T10:26:30.108] error: cannot create cgroup context for cgroup/v2
+[2025-07-02T10:26:30.108] error: Unable to initialize cgroup plugin
+[2025-07-02T10:26:30.108] error: slurmd initialization failed
+[2025-07-02T10:31:44.950] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-02T10:31:44.956] slurmd version 23.11.4 started
+[2025-07-02T10:31:44.956] slurmd started on Wed, 02 Jul 2025 10:31:44 +0900
+[2025-07-02T10:31:44.957] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031887 TmpDisk=1876180 Uptime=888 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-02T10:31:53.960] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:32:03.964] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:32:14.967] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:32:27.971] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:32:44.974] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:33:09.978] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:33:50.981] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:35:03.984] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:37:20.988] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:41:49.918] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:44:06.922] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:46:23.926] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:48:40.930] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:50:57.933] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:53:14.937] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:55:31.941] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T10:57:48.945] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:00:05.949] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:02:22.953] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:04:39.957] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:06:56.961] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:09:13.965] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:11:30.969] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:13:47.973] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:16:04.977] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:18:21.981] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:20:38.985] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:22:55.989] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:25:12.993] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:27:29.997] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:29:47.001] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:32:04.005] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:34:21.008] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:36:38.012] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:38:55.016] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:41:12.020] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:43:29.024] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:45:46.028] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:48:03.032] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:50:20.036] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:52:37.040] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:54:54.044] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:57:11.048] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T11:59:28.052] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:01:45.056] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:04:02.060] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:06:19.063] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:08:36.067] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:10:53.071] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:13:10.075] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:15:27.078] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:17:44.082] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:20:01.086] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:22:18.090] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:24:35.093] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:26:52.097] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:29:09.101] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:31:26.105] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:33:43.109] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:36:00.113] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:38:17.117] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:40:34.121] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:42:51.125] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:45:08.129] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:47:25.133] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:49:42.137] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:51:59.140] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:54:16.144] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:56:33.148] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T12:58:50.152] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:01:07.156] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:03:24.160] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:05:41.164] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:07:58.168] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:10:15.172] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:12:32.176] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:14:49.179] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:17:06.183] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:19:23.187] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:21:40.191] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:23:57.195] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:26:14.199] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:28:31.203] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:30:48.206] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:33:05.210] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:35:22.214] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:37:39.218] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:39:56.222] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:42:13.226] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:44:30.230] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:46:47.233] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:49:04.238] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:51:21.242] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:53:38.245] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:55:55.249] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T13:58:12.253] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:00:29.257] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:02:46.262] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:05:03.266] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:07:20.270] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:09:37.274] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:11:54.277] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:14:11.281] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:16:28.285] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:18:45.290] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:21:02.293] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:23:19.298] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:25:36.302] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:27:53.306] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:30:10.309] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:32:27.313] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:34:44.317] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:37:01.321] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:39:18.325] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:41:35.329] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:45:08.510] Slurmd shutdown completing
+[2025-07-02T14:45:08.712] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-02T14:45:08.716] slurmd version 23.11.4 started
+[2025-07-02T14:45:08.717] slurmd started on Wed, 02 Jul 2025 14:45:08 +0900
+[2025-07-02T14:45:08.717] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031887 TmpDisk=1876180 Uptime=16091 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-02T14:45:17.721] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:45:27.725] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:45:38.729] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:45:51.732] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:46:08.736] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:46:33.740] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:47:14.743] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:48:27.746] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:50:44.750] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:53:01.753] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:55:18.757] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:57:35.760] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T14:59:52.764] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:02:09.768] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:04:26.771] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:06:43.775] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:09:00.779] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:11:17.783] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:13:34.787] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:15:51.791] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:18:08.795] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:20:25.798] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:22:42.802] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:24:59.806] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:27:16.810] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:29:33.814] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:31:50.818] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:33:58.832] Slurmd shutdown completing
+[2025-07-02T15:33:59.034] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-02T15:33:59.038] slurmd version 23.11.4 started
+[2025-07-02T15:33:59.039] slurmd started on Wed, 02 Jul 2025 15:33:59 +0900
+[2025-07-02T15:33:59.039] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031887 TmpDisk=1876180 Uptime=19022 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-02T15:34:08.043] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:34:18.047] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:34:29.051] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:34:42.054] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:34:59.058] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:35:24.062] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:36:05.066] error: Unable to register: Unable to contact slurm controller (connect failure)
+[2025-07-02T15:37:09.080] Slurmd shutdown completing
+[2025-07-02T15:37:09.283] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-02T15:37:09.288] slurmd version 23.11.4 started
+[2025-07-02T15:37:09.288] slurmd started on Wed, 02 Jul 2025 15:37:09 +0900
+[2025-07-02T15:37:09.289] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031887 TmpDisk=1876180 Uptime=19212 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-02T15:50:09.475] Slurmd shutdown completing
+[2025-07-02T15:50:09.680] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-02T15:50:09.684] slurmd version 23.11.4 started
+[2025-07-02T15:50:09.685] slurmd started on Wed, 02 Jul 2025 15:50:09 +0900
+[2025-07-02T15:50:09.685] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031887 TmpDisk=1876180 Uptime=19992 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-02T15:59:26.825] Slurmd shutdown completing
+[2025-07-02T15:59:27.022] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-02T15:59:27.026] slurmd version 23.11.4 started
+[2025-07-02T15:59:27.027] slurmd started on Wed, 02 Jul 2025 15:59:27 +0900
+[2025-07-02T15:59:27.027] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031887 TmpDisk=1876180 Uptime=20550 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-02T16:02:47.735] Slurmd shutdown completing
+[2025-07-02T16:02:47.938] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-02T16:02:47.942] slurmd version 23.11.4 started
+[2025-07-02T16:02:47.943] slurmd started on Wed, 02 Jul 2025 16:02:47 +0900
+[2025-07-02T16:02:47.943] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031887 TmpDisk=1876180 Uptime=20751 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-02T16:09:23.891] Slurmd shutdown completing
+[2025-07-02T16:09:24.093] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-02T16:09:24.097] slurmd version 23.11.4 started
+[2025-07-02T16:09:24.098] slurmd started on Wed, 02 Jul 2025 16:09:24 +0900
+[2025-07-02T16:09:24.098] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031887 TmpDisk=1876180 Uptime=21147 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-02T16:11:42.694] Slurmd shutdown completing
+[2025-07-02T16:11:42.899] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-02T16:11:42.903] slurmd version 23.11.4 started
+[2025-07-02T16:11:42.903] slurmd started on Wed, 02 Jul 2025 16:11:42 +0900
+[2025-07-02T16:11:42.904] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031887 TmpDisk=1876180 Uptime=21286 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-02T16:19:01.013] launch task StepId=1.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:50600
+[2025-07-02T16:19:01.456] [1.0] done with step
+[2025-07-02T16:19:27.752] launch task StepId=2.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:34736
+[2025-07-02T16:19:28.182] [2.0] done with step
+[2025-07-02T16:43:41.470] Slurmd shutdown completing
+[2025-07-02T17:11:50.907] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-02T17:11:50.913] slurmd version 23.11.4 started
+[2025-07-02T17:11:50.914] slurmd started on Wed, 02 Jul 2025 17:11:50 +0900
+[2025-07-02T17:11:50.914] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031887 TmpDisk=1876180 Uptime=70 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-02T17:25:39.140] launch task StepId=4.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:60546
+[2025-07-02T17:25:39.547] [4.0] done with step
+[2025-07-02T17:28:38.394] launch task StepId=5.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:42020
+[2025-07-02T17:29:21.250] [5.0] error: *** STEP 5.0 ON hhi CANCELLED AT 2025-07-02T17:29:21 ***
+[2025-07-02T17:29:50.950] [5.0] stepd_cleanup: done with step (rc[0x9]:Bad file descriptor, cleanup_rc[0x0]:No error)
+[2025-07-02T17:32:47.211] Slurmd shutdown completing
+[2025-07-02T17:50:54.004] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-02T17:50:54.009] slurmd version 23.11.4 started
+[2025-07-02T17:50:54.010] slurmd started on Wed, 02 Jul 2025 17:50:54 +0900
+[2025-07-02T17:50:54.010] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031883 TmpDisk=1876180 Uptime=70 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-03T16:08:08.464] Slurmd shutdown completing
+[2025-07-03T16:11:25.002] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-03T16:11:25.008] slurmd version 23.11.4 started
+[2025-07-03T16:11:25.009] slurmd started on Thu, 03 Jul 2025 16:11:25 +0900
+[2025-07-03T16:11:25.009] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=70 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-03T16:14:15.602] launch task StepId=6.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:41694
+[2025-07-03T16:14:16.044] [6.0] done with step
+[2025-07-03T16:14:34.877] launch task StepId=7.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:34854
+[2025-07-03T16:14:37.625] [7.0] stepd_cleanup: done with step (rc[0x7b00]:Unknown error 31488, cleanup_rc[0x0]:No error)
+[2025-07-03T16:15:52.041] launch task StepId=10.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:57014
+[2025-07-03T16:16:22.108] [10.0] error: *** STEP 10.0 ON hhi CANCELLED AT 2025-07-03T16:16:22 ***
+[2025-07-03T16:16:23.223] [10.0] stepd_cleanup: done with step (rc[0x2]:No such file or directory, cleanup_rc[0x0]:No error)
+[2025-07-03T17:20:03.278] launch task StepId=11.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:37796
+[2025-07-03T17:20:03.697] [11.0] done with step
+[2025-07-03T17:20:07.811] launch task StepId=12.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:37812
+[2025-07-03T17:21:12.222] [12.0] done with step
+[2025-07-03T18:56:00.709] Slurmd shutdown completing
+[2025-07-03T19:03:28.058] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-03T19:03:28.064] slurmd version 23.11.4 started
+[2025-07-03T19:03:28.064] slurmd started on Thu, 03 Jul 2025 19:03:28 +0900
+[2025-07-03T19:03:28.065] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=70 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-10T09:54:45.271] Slurmd shutdown completing
+[2025-07-10T10:06:56.037] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-10T10:06:56.043] slurmd version 23.11.4 started
+[2025-07-10T10:06:56.044] slurmd started on Thu, 10 Jul 2025 10:06:56 +0900
+[2025-07-10T10:06:56.044] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=70 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-10T10:21:36.407] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-10T10:21:36.413] slurmd version 23.11.4 started
+[2025-07-10T10:21:36.414] slurmd started on Thu, 10 Jul 2025 10:21:36 +0900
+[2025-07-10T10:21:36.414] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=70 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-10T10:44:53.375] Slurmd shutdown completing
+[2025-07-10T10:49:54.424] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-10T10:49:54.428] slurmd version 23.11.4 started
+[2025-07-10T10:49:54.429] slurmd started on Thu, 10 Jul 2025 10:49:54 +0900
+[2025-07-10T10:49:54.429] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=71 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-10T15:25:26.240] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-10T15:25:26.248] warning: Core limit is only 0 KB
+[2025-07-10T15:25:26.248] slurmd version 23.11.4 started
+[2025-07-10T15:25:26.250] error: Error binding slurm stream socket: Address already in use
+[2025-07-10T15:25:26.250] fatal: Unable to bind listen port (6818): Address already in use
+[2025-07-10T15:25:28.568] gpu/nvml: _get_system_gpu_list_nvml: 9 GPU system device(s) detected
+[2025-07-10T15:25:28.568] Gres Name=gpu Type=A100 Count=1 Flags=HAS_FILE,HAS_TYPE,ENV_NVML
+[2025-07-10T15:25:28.568] Gres Name=gpu Type=A100 Count=1 Flags=HAS_FILE,HAS_TYPE,ENV_NVML
+[2025-07-10T15:25:28.568] Gres Name=gpu Type=A100 Count=1 Flags=HAS_FILE,HAS_TYPE,ENV_NVML
+[2025-07-10T15:25:28.568] Gres Name=gpu Type=A100 Count=1 Flags=HAS_FILE,HAS_TYPE,ENV_NVML
+[2025-07-10T15:25:28.568] Gres Name=gpu Type=A100 Count=1 Flags=HAS_FILE,HAS_TYPE,ENV_NVML
+[2025-07-10T15:25:28.568] Gres Name=gpu Type=A100 Count=1 Flags=HAS_FILE,HAS_TYPE,ENV_NVML
+[2025-07-10T15:25:28.568] Gres Name=gpu Type=A100 Count=1 Flags=HAS_FILE,HAS_TYPE,ENV_NVML
+[2025-07-10T15:25:28.568] Gres Name=gpu Type=A100 Count=1 Flags=HAS_FILE,HAS_TYPE,ENV_NVML
+[2025-07-10T15:25:28.568] Gres Name=gpu Type=A100 Count=1 Flags=HAS_FILE,HAS_TYPE,ENV_NVML
+[2025-07-10T15:25:28.568] topology/default: init: topology Default plugin loaded
+[2025-07-10T15:25:28.571] cred/munge: init: Munge credential signature plugin loaded
+[2025-07-10T15:25:28.575] warning: Core limit is only 0 KB
+[2025-07-10T15:25:28.575] slurmd version 23.11.4 started
+[2025-07-10T15:25:28.576] error: Error binding slurm stream socket: Address already in use
+[2025-07-10T15:25:28.576] fatal: Unable to bind listen port (6818): Address already in use
+[2025-07-10T16:13:32.984] launch task StepId=13.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:57776
+[2025-07-10T16:13:35.470] [13.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2025-07-10T16:13:54.287] launch task StepId=14.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:35908
+[2025-07-10T17:05:45.398] [14.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2025-07-10T17:13:44.515] launch task StepId=15.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:56144
+[2025-07-10T17:13:46.420] [15.0] error: *** STEP 15.0 ON hhi CANCELLED AT 2025-07-10T17:13:46 ***
+[2025-07-10T17:13:46.471] [15.0] stepd_cleanup: done with step (rc[0x9]:Bad file descriptor, cleanup_rc[0x0]:No error)
+[2025-07-10T17:13:51.362] launch task StepId=16.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:58266
+[2025-07-10T17:14:10.343] [16.0] error: *** STEP 16.0 ON hhi CANCELLED AT 2025-07-10T17:14:10 ***
+[2025-07-10T17:14:10.563] [16.0] stepd_cleanup: done with step (rc[0x9]:Bad file descriptor, cleanup_rc[0x0]:No error)
+[2025-07-10T17:20:41.461] launch task StepId=17.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:57302
+[2025-07-10T17:46:41.567] [17.0] error: *** STEP 17.0 ON hhi CANCELLED AT 2025-07-10T17:46:41 ***
+[2025-07-10T17:46:42.374] [17.0] stepd_cleanup: done with step (rc[0x9]:Bad file descriptor, cleanup_rc[0x0]:No error)
+[2025-07-10T18:06:01.520] launch task StepId=18.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:52504
+[2025-07-10T18:06:01.543] [18.0] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-10T18:06:01.568] [18.0] stepd_cleanup: done with step (rc[0x1200]:Unknown error 4608, cleanup_rc[0x0]:No error)
+[2025-07-10T18:06:41.189] Slurmd shutdown completing
+[2025-07-10T18:10:05.642] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-10T18:10:05.649] slurmd version 23.11.4 started
+[2025-07-10T18:10:05.651] slurmd started on Thu, 10 Jul 2025 18:10:05 +0900
+[2025-07-10T18:10:05.651] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=71 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-10T18:12:28.662] launch task StepId=19.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:49322
+[2025-07-10T18:12:28.689] [19.0] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-10T18:12:29.049] [19.0] done with step
+[2025-07-10T18:12:30.622] launch task StepId=20.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:49342
+[2025-07-10T18:12:30.641] [20.0] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-10T18:12:30.948] [20.0] done with step
+[2025-07-10T18:16:52.974] Slurmd shutdown completing
+[2025-07-10T18:20:16.827] error: Waiting for gres.conf file /dev/nvidia0
+[2025-07-10T18:20:35.830] fatal: can't stat gres.conf file /dev/nvidia0: No such file or directory
+[2025-07-10T18:36:09.872] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-10T18:36:09.877] slurmd version 23.11.4 started
+[2025-07-10T18:36:09.878] slurmd started on Thu, 10 Jul 2025 18:36:09 +0900
+[2025-07-10T18:36:09.878] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=71 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-10T18:38:17.172] launch task StepId=21.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:51820
+[2025-07-10T18:38:17.197] [21.0] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-10T18:38:17.584] [21.0] done with step
+[2025-07-10T19:50:37.992] launch task StepId=22.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:34320
+[2025-07-10T19:50:38.010] [22.0] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-10T19:50:38.349] [22.0] done with step
+[2025-07-10T22:32:20.785] Slurmd shutdown completing
+[2025-07-10T22:32:20.818] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-10T22:32:20.822] slurmd version 23.11.4 started
+[2025-07-10T22:32:20.823] slurmd started on Thu, 10 Jul 2025 22:32:20 +0900
+[2025-07-10T22:32:20.823] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=14242 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-10T22:33:17.298] Slurmd shutdown completing
+[2025-07-10T22:33:17.329] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-10T22:33:17.333] slurmd version 23.11.4 started
+[2025-07-10T22:33:17.334] slurmd started on Thu, 10 Jul 2025 22:33:17 +0900
+[2025-07-10T22:33:17.334] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=14298 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-11T00:48:16.982] launch task StepId=23.0 request from UID:1001 GID:1001 HOST:127.0.0.1 PORT:37560
+[2025-07-11T00:48:16.998] [23.0] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T00:48:17.347] [23.0] done with step
+[2025-07-11T00:51:22.924] launch task StepId=24.0 request from UID:1001 GID:1001 HOST:127.0.0.1 PORT:33686
+[2025-07-11T00:51:22.941] [24.0] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T00:51:23.313] [24.0] done with step
+[2025-07-11T00:51:34.044] launch task StepId=25.0 request from UID:1001 GID:1001 HOST:127.0.0.1 PORT:42464
+[2025-07-11T00:51:34.062] [25.0] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T00:51:34.766] [25.0] done with step
+[2025-07-11T00:53:46.826] launch task StepId=26.0 request from UID:1000 GID:1000 HOST:127.0.0.1 PORT:45664
+[2025-07-11T00:53:46.851] [26.0] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T00:53:47.509] [26.0] done with step
+[2025-07-11T01:19:54.004] Launching batch job 27 for UID 1000
+[2025-07-11T01:19:54.021] [27.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T01:19:54.784] [27.batch] stepd_cleanup: done with step (rc[0x200]:Unknown error 512, cleanup_rc[0x0]:No error)
+[2025-07-11T01:21:43.731] Launching batch job 28 for UID 1001
+[2025-07-11T01:21:43.752] [28.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T01:21:44.631] [28.batch] stepd_cleanup: done with step (rc[0x200]:Unknown error 512, cleanup_rc[0x0]:No error)
+[2025-07-11T01:26:36.756] Launching batch job 29 for UID 1001
+[2025-07-11T01:26:36.775] [29.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T01:28:22.606] [29.batch] error: *** JOB 29 ON hhi CANCELLED AT 2025-07-11T01:28:22 ***
+[2025-07-11T01:28:23.626] [29.batch] stepd_cleanup: done with step (rc[0xf]:Block device required, cleanup_rc[0x0]:No error)
+[2025-07-11T02:59:58.573] Launching batch job 30 for UID 1000
+[2025-07-11T02:59:58.590] [30.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T03:00:00.102] [30.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2025-07-11T03:17:46.730] Launching batch job 31 for UID 1000
+[2025-07-11T03:17:46.748] [31.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T03:17:50.493] [31.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2025-07-11T03:18:16.003] Launching batch job 32 for UID 1000
+[2025-07-11T03:18:16.021] [32.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T03:18:34.301] [32.batch] error: *** JOB 32 ON hhi CANCELLED AT 2025-07-11T03:18:34 ***
+[2025-07-11T03:18:35.313] [32.batch] stepd_cleanup: done with step (rc[0xf]:Block device required, cleanup_rc[0x0]:No error)
+[2025-07-11T03:20:30.747] Launching batch job 33 for UID 1000
+[2025-07-11T03:20:30.766] [33.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T03:20:33.003] Launching batch job 34 for UID 1000
+[2025-07-11T03:20:33.025] [34.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T03:20:36.003] Launching batch job 35 for UID 1000
+[2025-07-11T03:20:36.021] [35.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T03:20:39.004] Launching batch job 36 for UID 1000
+[2025-07-11T03:20:39.005] Launching batch job 37 for UID 1000
+[2025-07-11T03:20:39.029] [37.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T03:20:39.029] [36.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T03:20:42.003] Launching batch job 39 for UID 1000
+[2025-07-11T03:20:42.004] Launching batch job 38 for UID 1000
+[2025-07-11T03:20:42.034] [38.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T03:20:42.034] [39.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T03:22:18.003] Launching batch job 40 for UID 1000
+[2025-07-11T03:22:18.033] [40.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T03:23:54.002] Launching batch job 41 for UID 1000
+[2025-07-11T03:23:54.029] [41.batch] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T09:53:27.921] [35.batch] error: *** JOB 35 ON hhi CANCELLED AT 2025-07-11T09:53:27 ***
+[2025-07-11T09:53:27.923] [36.batch] error: *** JOB 36 ON hhi CANCELLED AT 2025-07-11T09:53:27 ***
+[2025-07-11T09:53:27.925] [33.batch] error: *** JOB 33 ON hhi CANCELLED AT 2025-07-11T09:53:27 ***
+[2025-07-11T09:53:27.927] [41.batch] error: *** JOB 41 ON hhi CANCELLED AT 2025-07-11T09:53:27 ***
+[2025-07-11T09:53:27.933] [34.batch] error: *** JOB 34 ON hhi CANCELLED AT 2025-07-11T09:53:27 ***
+[2025-07-11T09:53:27.935] [40.batch] error: *** JOB 40 ON hhi CANCELLED AT 2025-07-11T09:53:27 ***
+[2025-07-11T09:53:27.938] [39.batch] error: *** JOB 39 ON hhi CANCELLED AT 2025-07-11T09:53:27 ***
+[2025-07-11T09:53:27.939] [38.batch] error: *** JOB 38 ON hhi CANCELLED AT 2025-07-11T09:53:27 ***
+[2025-07-11T09:53:27.944] [37.batch] error: *** JOB 37 ON hhi CANCELLED AT 2025-07-11T09:53:27 ***
+[2025-07-11T09:53:30.049] [36.batch] stepd_cleanup: done with step (rc[0xf]:Block device required, cleanup_rc[0x0]:No error)
+[2025-07-11T09:53:30.055] [35.batch] stepd_cleanup: done with step (rc[0xf]:Block device required, cleanup_rc[0x0]:No error)
+[2025-07-11T09:53:30.056] [33.batch] stepd_cleanup: done with step (rc[0xf]:Block device required, cleanup_rc[0x0]:No error)
+[2025-07-11T09:53:30.057] [41.batch] stepd_cleanup: done with step (rc[0xf]:Block device required, cleanup_rc[0x0]:No error)
+[2025-07-11T09:53:30.057] [34.batch] stepd_cleanup: done with step (rc[0xf]:Block device required, cleanup_rc[0x0]:No error)
+[2025-07-11T09:53:30.058] [40.batch] stepd_cleanup: done with step (rc[0xf]:Block device required, cleanup_rc[0x0]:No error)
+[2025-07-11T09:53:30.059] [39.batch] stepd_cleanup: done with step (rc[0xf]:Block device required, cleanup_rc[0x0]:No error)
+[2025-07-11T09:53:30.060] [38.batch] stepd_cleanup: done with step (rc[0xf]:Block device required, cleanup_rc[0x0]:No error)
+[2025-07-11T09:53:30.060] [37.batch] stepd_cleanup: done with step (rc[0xf]:Block device required, cleanup_rc[0x0]:No error)
+[2025-07-11T11:11:36.264] Slurmd shutdown completing
+[2025-07-11T14:02:37.607] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-11T14:02:37.613] slurmd version 23.11.4 started
+[2025-07-11T14:02:37.614] slurmd started on Fri, 11 Jul 2025 14:02:37 +0900
+[2025-07-11T14:02:37.614] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=71 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-11T14:52:37.101] Slurmd shutdown completing
+[2025-07-14T08:46:46.836] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-14T08:46:46.842] slurmd version 23.11.4 started
+[2025-07-14T08:46:46.843] slurmd started on Mon, 14 Jul 2025 08:46:46 +0900
+[2025-07-14T08:46:46.843] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=71 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-07-25T10:22:54.449] Slurmd shutdown completing
+[2025-07-25T10:23:31.423] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-07-25T10:23:31.427] slurmd version 23.11.4 started
+[2025-07-25T10:23:31.427] slurmd started on Fri, 25 Jul 2025 10:23:31 +0900
+[2025-07-25T10:23:31.428] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=956269 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-12-09T11:07:09.119] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-12-09T11:07:09.128] slurmd version 23.11.4 started
+[2025-12-09T11:07:09.129] slurmd started on Tue, 09 Dec 2025 11:07:09 +0900
+[2025-12-09T11:07:09.129] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031876 TmpDisk=1876180 Uptime=73 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2025-12-09T11:19:00.263] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2025-12-09T11:19:00.270] slurmd version 23.11.4 started
+[2025-12-09T11:19:00.271] slurmd started on Tue, 09 Dec 2025 11:19:00 +0900
+[2025-12-09T11:19:00.271] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031876 TmpDisk=1876180 Uptime=71 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2026-03-12T09:56:13.969] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2026-03-12T09:56:13.975] slurmd version 23.11.4 started
+[2026-03-12T09:56:13.976] slurmd started on Thu, 12 Mar 2026 09:56:13 +0900
+[2026-03-12T09:56:13.976] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031876 TmpDisk=1876180 Uptime=87 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2026-03-16T09:37:33.839] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2026-03-16T09:37:33.845] slurmd version 23.11.4 started
+[2026-03-16T09:37:33.846] slurmd started on Mon, 16 Mar 2026 09:37:33 +0900
+[2026-03-16T09:37:33.846] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031876 TmpDisk=1876180 Uptime=83 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2026-03-17T11:26:31.859] Slurmd shutdown completing
+[2026-03-17T11:46:59.999] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2026-03-17T11:47:00.005] slurmd version 23.11.4 started
+[2026-03-17T11:47:00.006] slurmd started on Tue, 17 Mar 2026 11:47:00 +0900
+[2026-03-17T11:47:00.006] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=71 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)
+[2026-04-08T08:56:34.570] We were configured with nvml functionality, but that lib wasn't found on the system.
+[2026-04-08T08:56:34.577] slurmd version 23.11.4 started
+[2026-04-08T08:56:34.578] slurmd started on Wed, 08 Apr 2026 08:56:34 +0900
+[2026-04-08T08:56:34.578] CPUs=128 Boards=1 Sockets=2 Cores=32 Threads=2 Memory=1031877 TmpDisk=1876180 Uptime=71 CPUSpecList=(null) FeaturesAvail=(null) FeaturesActive=(null)

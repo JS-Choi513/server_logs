@@ -1,0 +1,96 @@
+Module                  Size  Used by
+nvidia_uvm           2093056  0
+tls                   155648  0
+veth                   45056  0
+nf_conntrack_netlink    57344  0
+xt_nat                 12288  38
+xt_tcpudp              16384  40
+xt_conntrack           12288  5
+xt_MASQUERADE          16384  5
+bridge                425984  0
+stp                    12288  1 bridge
+llc                    16384  2 bridge,stp
+xt_set                 20480  0
+ip_set                 61440  1 xt_set
+nft_chain_nat          12288  23
+nf_nat                 61440  3 xt_nat,nft_chain_nat,xt_MASQUERADE
+nf_conntrack          196608  5 xt_conntrack,nf_nat,xt_nat,nf_conntrack_netlink,xt_MASQUERADE
+nf_defrag_ipv6         24576  1 nf_conntrack
+nf_defrag_ipv4         12288  1 nf_conntrack
+xt_addrtype            12288  4
+nft_compat             20480  92
+nf_tables             376832  567 nft_compat,nft_chain_nat
+libcrc32c              12288  3 nf_conntrack,nf_nat,nf_tables
+nfnetlink              20480  5 nft_compat,nf_conntrack_netlink,nf_tables,ip_set
+xfrm_user              61440  1
+nvme_fabrics           36864  0
+nvme_keyring           20480  1 nvme_fabrics
+overlay               212992  9
+binfmt_misc            24576  1
+nvidia_drm            139264  18
+nvidia_modeset       1560576  2 nvidia_drm
+ipmi_ssif              45056  0
+intel_rapl_msr         20480  0
+intel_rapl_common      40960  1 intel_rapl_msr
+amd64_edac             65536  0
+edac_mce_amd           28672  1 amd64_edac
+kvm_amd               212992  0
+kvm                  1413120  1 kvm_amd
+irqbypass              12288  1 kvm
+crct10dif_pclmul       12288  1
+polyval_clmulni        12288  0
+polyval_generic        12288  1 polyval_clmulni
+ghash_clmulni_intel    16384  0
+sha256_ssse3           32768  0
+sha1_ssse3             32768  0
+aesni_intel           356352  0
+crypto_simd            16384  1 aesni_intel
+cryptd                 24576  2 crypto_simd,ghash_clmulni_intel
+rapl                   20480  0
+wmi_bmof               12288  0
+nvidia              104964096  284 nvidia_uvm,nvidia_modeset
+nls_iso8859_1          12288  1
+ast                   118784  1
+i2c_algo_bit           16384  1 ast
+joydev                 32768  0
+input_leds             12288  0
+ccp                   143360  1 kvm_amd
+k10temp                16384  0
+video                  77824  1 nvidia_modeset
+ptdma                  24576  0
+acpi_ipmi              24576  0
+ipmi_si                86016  1
+ipmi_devintf           16384  0
+ipmi_msghandler        94208  4 ipmi_devintf,ipmi_si,acpi_ipmi,ipmi_ssif
+mac_hid                12288  0
+sch_fq_codel           24576  128
+msr                    12288  0
+parport_pc             53248  0
+ppdev                  24576  0
+lp                     28672  0
+parport                73728  3 parport_pc,lp,ppdev
+efi_pstore             12288  0
+ip_tables              32768  0
+x_tables               65536  8 xt_conntrack,nft_compat,xt_tcpudp,xt_addrtype,xt_nat,xt_set,ip_tables,xt_MASQUERADE
+autofs4                57344  2
+cdc_ether              24576  0
+usbnet                 61440  1 cdc_ether
+mii                    20480  1 usbnet
+hid_generic            12288  0
+usbhid                 77824  0
+hid                   180224  2 usbhid,hid_generic
+crc32_pclmul           12288  0
+nvme                   61440  2
+megaraid_sas          229376  1
+ahci                   49152  0
+ixgbe                 524288  0
+libahci                53248  1 ahci
+xfrm_algo              16384  2 xfrm_user,ixgbe
+nvme_core             212992  4 nvme,nvme_fabrics
+dca                    16384  1 ixgbe
+mdio                   12288  1 ixgbe
+nvme_auth              28672  1 nvme_core
+xhci_pci               24576  0
+i2c_piix4              32768  0
+xhci_pci_renesas       20480  1 xhci_pci
+wmi                    28672  2 video,wmi_bmof
